@@ -1,7 +1,6 @@
 # Predicting Self-Reported Mental Health Scores from Music Listening Habits
 
-Course project for Introduction to Data Mining, Yıldız Technical University, Department of Computer Engineering (2023).
-Project team: Filiz Molla and Melike Sena Ankara.
+Two-person course project for Introduction to Data Mining, Yıldız Technical University, Department of Computer Engineering (2023).
 
 This project looks at whether a person's music listening habits are related to their self-reported anxiety, depression, insomnia and OCD scores, and tries to predict these scores from music preferences.
 
